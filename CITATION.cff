@@ -2,7 +2,7 @@ cff-version: 1.2.0
 type: software
 title: PicoGK
 
-version: "2.4.0"
+version: "2.4.1"
 date-released: "2026-12-15"
 doi: "10.5281/zenodo.25234023"
 
