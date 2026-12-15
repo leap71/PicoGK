@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+type: software
+title: PicoGK
+
+message: >-
+  If you use PicoGK in published work, please cite it using the
+  metadata below and include the version you used.
+
+authors:
+  - family-names: Kayser
+    given-names: Lin
+    affiliation: "LEAP 71"
+    orcid: "https://orcid.org/0009-0002-8106-4569"
+  - name: "LEAP 71"
+
+abstract: >-
+  PicoGK is a compact and robust open-source geometry kernel
+  for Computational Engineering, developed by LEAP 71.
+
+repository-code: "https://github.com/leap71/PicoGK"
+url: "https://picogk.org/"
+license: Apache-2.0
+
+keywords:
+  - Computational Engineering
+  - computational geometry
+  - geometry kernel
+  - Additive Manufacturing
+  - autonomous engineering
