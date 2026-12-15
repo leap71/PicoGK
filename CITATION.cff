@@ -11,7 +11,9 @@ authors:
     given-names: Lin
     affiliation: "LEAP 71"
     orcid: "https://orcid.org/0009-0002-8106-4569"
+    website: "https://linkayser.com/"
   - name: "LEAP 71"
+    website: "https://leap71.com/"
 
 abstract: >-
   PicoGK is a compact and robust open-source geometry kernel

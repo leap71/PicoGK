@@ -14,3 +14,6 @@ We believe **Computational Engineering** will radically transform how we design 
 
 Explore more at [PicoGK.org](https://picogk.org).
 
+## Citation
+
+If you use PicoGK in published work, please cite it using the metadata in [CITATION.cff](https://github.com/leap71/PicoGK/blob/main/CITATION.cff) and include the PicoGK version you used.
